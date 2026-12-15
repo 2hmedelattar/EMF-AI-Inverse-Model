@@ -23,7 +23,7 @@ env/
 .env
 
 # Datasets
-data/
+/data/
 *.csv
 
 # Model Artifacts
