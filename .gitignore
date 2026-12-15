@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Environment Variables
+.env
+
+# Datasets
+data/
+*.csv
+
+# Model Artifacts
+artifacts/
+*.pth
+*.pt
+*.ckpt
+
+# Logs
+logs/
+*.log
